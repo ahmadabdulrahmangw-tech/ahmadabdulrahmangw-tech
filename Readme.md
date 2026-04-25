@@ -22,7 +22,7 @@
 const ahmad = {
   username:   "ahmadabdulrahmangw-tech",
   role:       "Fullstack Developer",
-  location:   "🌍 World",
+  location:   "NRW",
   status:     "⚡ Currently building something awesome",
 
   stack: {
